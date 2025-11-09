@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healthy Eating Tips</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.7;
+      background-color: #f6faf6;
+      color: #333;
+    }
+    header {
+      background-color: #43a047;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+    header h1 {
+      font-size: 2.2em;
+      margin-bottom: 8px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #dcedc8;
+    }
+    .hero {
+      background-image: url('https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg');
+      background-size: cover;
+      background-position: center;
+      text-align: center;
+      color: white;
+      padding: 100px 20px;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.45);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: auto;
+    }
+    .hero h2 {
+      font-size: 2.5em;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      font-size: 1.2em;
+      color: #f1f1f1;
+    }
+    .content {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+    .tip {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-left: 6px solid #66bb6a;
+      border-radius: 5px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+    .tip h3 {
+      color: #2e7d32;
+      margin-bottom: 10px;
+    }
+    .tip img {
+      width: 100%;
+      border-radius: 6px;
+      margin-top: 10px;
+    }
+    .recipes {
+      background-color: #e8f5e9;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .recipes h2 {
+      color: #2e7d32;
+      margin-bottom: 30px;
+      font-size: 2em;
+    }
+    .recipe-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .recipe-card {
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .recipe-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .recipe-card h4 {
+      padding: 15px;
+      color: #388e3c;
+    }
+    .lifestyle {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+    .lifestyle h2 {
+      text-align: center;
+      color: #2e7d32;
+      margin-bottom: 30px;
+    }
+    .lifestyle-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .life-item {
+      background: white;
+      text-align: center;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .life-item:hover {
+      background: #f1f8e9;
+    }
+    .life-item img {
+      width: 60px;
+      margin-bottom: 10px;
+    }
+    .cta {
+      background-color: #43a047;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+      margin-top: 40px;
+    }
+    .cta h2 {
+      margin-bottom: 15px;
+      font-size: 2em;
+    }
+    .cta button {
+      background: white;
+      color: #43a047;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1em;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .cta button:hover {
+      background: #dcedc8;
+    }
+    footer {
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Healthy Eating Tips</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#tips">Tips</a>
+      <a href="#recipes">Recipes</a>
+      <a href="#lifestyle">Lifestyle</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Eat Well, Live Well</h2>
+      <p>Discover small daily habits that make a big difference to your health and happiness.</p>
+    </div>
+  </section>
+
+  <section class="content" id="tips">
+    <div class="tip">
+      <h3>1. Eat More Fruits and Vegetables</h3>
+      <p>Include a variety of colorful fruits and vegetables in your meals. They’re rich in vitamins, minerals, and antioxidants that keep your body strong and glowing.</p>
+      <img src="https://images.pexels.com/photos/1640774/pexels-photo-1640774.jpeg" alt="Fresh fruits and vegetables">
+    </div>
+
+    <div class="tip">
+      <h3>2. Stay Hydrated</h3>
+      <p>Drink plenty of water throughout the day. Carry a reusable water bottle and take small sips regularly to stay refreshed and energized.</p>
+      <img src="https://images.pexels.com/photos/416528/pexels-photo-416528.jpeg" alt="Water bottle">
+    </div>
+
+    <div class="tip">
+      <h3>3. Choose Whole Grains</h3>
+      <p>Whole grains like oats, brown rice, and quinoa keep you full longer and provide sustained energy for your busy day.</p>
+      <img src="https://simplyfresh.info/wp-content/uploads/2015/09/simply-wholegrainstips.jpg" alt="Whole grains bowl">
+    </div>
+  </section>
+
+  <section class="recipes" id="recipes">
+    <h2>Featured Recipes</h2>
+    <div class="recipe-grid">
+      <div class="recipe-card">
+        <img src="https://images.pexels.com/photos/1332275/pexels-photo-1332275.jpeg" alt="Green smoothie">
+        <h4>Green Energy Smoothie</h4>
+      </div>
+      <div class="recipe-card">
+        <img src="https://images.pexels.com/photos/1640770/pexels-photo-1640770.jpeg" alt="Grilled vegetable salad">
+        <h4>Grilled Veggie Salad</h4>
+      </div>
+      <div class="recipe-card">
+        <img src="https://images.pexels.com/photos/1640772/pexels-photo-1640772.jpeg" alt="Overnight oats">
+        <h4>Overnight Oats Bowl</h4>
+      </div>
+    </div>
+  </section>
+
+  <section class="lifestyle" id="lifestyle">
+    <h2>Healthy Lifestyle Habits</h2>
+    <div class="lifestyle-grid">
+      <div class="life-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/2965/2965567.png" alt="Sleep icon">
+        <h4>Get Enough Sleep</h4>
+        <p>Rest is as important as eating well. Aim for 7–8 hours each night to recharge your mind and body.</p>
+      </div>
+      <div class="life-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/1048/1048940.png" alt="Exercise icon">
+        <h4>Stay Active</h4>
+        <p>Even a 30-minute walk can improve your circulation, reduce stress, and lift your mood.</p>
+      </div>
+      <div class="life-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/2161/2161820.png" alt="Meditation icon">
+        <h4>Practice Mindfulness</h4>
+        <p>Take a few minutes daily to breathe deeply, meditate, or simply enjoy a quiet moment.</p>
+      </div>
+      <div class="life-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/2171/2171999.png" alt="Community icon">
+        <h4>Connect with Others</h4>
+        <p>Healthy living also means building strong relationships and sharing positive experiences.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <h2>Start Your Health Journey Today</h2>
+    <p>Every small step counts — begin by adding one healthy habit this week!</p>
+    <button>Join Our Newsletter</button>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Healthy Living Hub | Eat Smart, Stay Strong</p>
+  </footer>
+
+</body>
+</html>
+G
